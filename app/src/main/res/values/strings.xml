@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">QLChiTieu</string>
+    <string name="nav_overview">Tổng quan</string>
+    <string name="nav_transactions">Giao dịch</string>
+    <string name="nav_statistics">Thống kê</string>
+    <string name="nav_management">Quản lý</string>
+</resources>
